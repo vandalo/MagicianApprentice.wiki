@@ -1,0 +1,32 @@
+# MagicianApprentice
+Magician Apprentice is a game console which is remake of the classical game "Zork" with some new amaizing stuff like fights at **real time** and **spells**
+## Story
+You are a magician apprentice. After many year of studies you have arrived at your final exam. This time the exam is different, it consists on a real work that magic council have assigned to you.
+
+You will have to face monsters at real time, fighting with the spells you learn throw the game to complete your mission.
+
+
+## Commands
+The commands are the actions you can do on the game.
+### General commands
+* Look: Says you what you have on the room you are.
+* Look me: You can see yourself.
+* Look _item_: Says the name, definition and properties of the item. This item can be in your inventory or in the room.
+* Look _monster's name_: Says the name and definition of the monster apart from the behaviour it has.
+* Inventory: Says what you have in your inventory.
+* Stats: Says your stats.
+### Movement commands
+You can move through the rooms of the game using direction commands. One direction can be locked by a closed door or a monster which is in front of it.
+* North / Go north: You try to move to the room which is situated at north.
+* South / Go south: You try to move to the room which is situated at south.
+* East / Go east: You try to move to the room which is situated at east.
+* West / Go west: You try to move to the room which is situated at west.
+* Up / Go up: You try to move to the room which is situated at up.
+* Down / Go down: You try to move to the room which is situated at down.
+### Actions
+* Open _direction_: This will try to open the door which is situated at the direction given.
+  * The locked door can be opened on different cases:
+    * Player must have an item at his inventory to unlock the door.
+    * Player must have more than 75% HP to unlock the door.
+    * The monster which is in the room must be defeated to unlock to door.
+## Spells
