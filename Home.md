@@ -30,3 +30,22 @@ You can move through the rooms of the game using direction commands. One directi
     * Player must have more than 75% HP to unlock the door.
     * The monster which is in the room must be defeated to unlock to door.
 ## Spells
+You will have to face the monster you will go finding during your adventure. To fight them you have the support of your spells. 
+
+To use an spell you must have the item _SpellbookPage_ which correspond at the spell apart from the mana needed to cast it.
+* Ignite: 
+  * Cost: 20 mana.
+  * Cooldown: 10 sec.
+  * Effect: This will cause 10hp damage at the monster on the room.
+* Exura: 
+  * Cost: 20 mana.
+  * Cooldown: 10 sec.
+  * Effect: This will heal yourself 30hp.
+* tortolize: 
+  * Cost: 10 mana.
+  * Cooldown: 60 sec.
+  * Effect: This will give you a 120 seconds energy shield. All the damage you receive while you have this shield active will be reduced by the shield. The shield will lose as seconds as damage receive.
+* emitwols: 
+  * Cost: 20 mana.
+  * Cooldown: 20 sec.
+  * Effect: The room enemy's cooldown will be doubled forever. 
