@@ -41,11 +41,11 @@ To use an spell you must have the item _SpellbookPage_ which correspond at the s
   * Cost: 20 mana.
   * Cooldown: 10 sec.
   * Effect: This will heal yourself 30hp.
-* tortolize: 
+* Tortolize: 
   * Cost: 10 mana.
   * Cooldown: 60 sec.
   * Effect: This will give you a 120 seconds energy shield. All the damage you receive while you have this shield active will be reduced by the shield. The shield will lose as seconds as damage receive.
-* emitwols: 
+* Emitwols: 
   * Cost: 20 mana.
   * Cooldown: 20 sec.
   * Effect: The room enemy's cooldown will be doubled forever. 
