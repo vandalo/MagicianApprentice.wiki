@@ -59,6 +59,7 @@ Here you will find the game guide step by step.
 * Go east.
 * Use Emitwols to double dragon cooldowns.
 * Atack dragon with ignite until you kill him.
+  * Check monsters guide to know how to kill the dragon.
 * Take DragonGem.
 
 Congratulations you have finished the game!
