@@ -60,4 +60,4 @@ You can find the guide step by step [here](https://github.com/vandalo/MagicianAp
 
 ## Monsters
 
-You can find the guide step by step [here](https://github.com/vandalo/MagicianApprentice/wiki/Monsters)
+You can find the monsters and how to kill each one [here](https://github.com/vandalo/MagicianApprentice/wiki/Monsters)
