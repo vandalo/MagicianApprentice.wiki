@@ -15,7 +15,7 @@ The commands are the actions you can do on the game.
 * Look _monster's name_: Says the name and definition of the monster apart from the behaviour it has.
 * Inventory: Says what you have in your inventory.
 * Stats: Says your stats.
-* Use _item1_ on _item2_: This will try to use the _item1_ on _item2_.
+
 ### Movement commands
 You can move through the rooms of the game using direction commands. One direction can be locked by a closed door or a monster which is in front of it.
 * North / Go north: You try to move to the room which is situated at north.
@@ -30,6 +30,8 @@ You can move through the rooms of the game using direction commands. One directi
     * Player must have an item at his inventory to unlock the door.
     * Player must have more than 75% HP to unlock the door.
     * The monster which is in the room must be defeated to unlock to door.
+* Use _item1_ on _item2_: This will try to use the _item1_ on _item2_.
+* Use _item_: This will try to use an item.
 ## Spells
 You will have to face the monster you will go finding during your adventure. To fight them you have the support of your spells. 
 
