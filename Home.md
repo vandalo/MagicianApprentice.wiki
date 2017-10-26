@@ -32,6 +32,7 @@ You can move through the rooms of the game using direction commands. One directi
     * The monster which is in the room must be defeated to unlock to door.
 * Use _item1_ on _item2_: This will try to use the _item1_ on _item2_.
 * Use _item_: This will try to use an item.
+* Take _item_: This will try to take the item into your inventory. Some items require an other item to be collected.
 ## Spells
 You will have to face the monster you will go finding during your adventure. To fight them you have the support of your spells. 
 
