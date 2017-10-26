@@ -15,6 +15,7 @@ The commands are the actions you can do on the game.
 * Look _monster's name_: Says the name and definition of the monster apart from the behaviour it has.
 * Inventory: Says what you have in your inventory.
 * Stats: Says your stats.
+* Use _item1_ on _item2_: This will try to use the _item1_ on _item2_.
 ### Movement commands
 You can move through the rooms of the game using direction commands. One direction can be locked by a closed door or a monster which is in front of it.
 * North / Go north: You try to move to the room which is situated at north.
