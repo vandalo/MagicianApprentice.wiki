@@ -53,3 +53,11 @@ To use an spell you must have the item _SpellbookPage_ which correspond at the s
 ## Map
 
 You can find the map of the game [here](https://github.com/vandalo/MagicianApprentice/wiki/Map)
+
+## Guide
+
+You can find the guide step by step [here](https://github.com/vandalo/MagicianApprentice/wiki/Guide)
+
+## Monsters
+
+You can find the guide step by step [here](https://github.com/vandalo/MagicianApprentice/wiki/Monsters)
