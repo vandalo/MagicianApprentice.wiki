@@ -56,8 +56,8 @@ You can find the map of the game [here](https://github.com/vandalo/MagicianAppre
 
 ## Guide
 
-You can find the guide step by step [here](https://github.com/vandalo/MagicianApprentice/wiki/Guide)
+You can find the guide step by step [here](https://github.com/vandalo/MagicianApprentice/wiki/Guide) _**SPOIL!!!**_
 
 ## Monsters
 
-You can find the monsters and how to kill each one [here](https://github.com/vandalo/MagicianApprentice/wiki/Monsters)
+You can find the monsters and how to kill each one [here](https://github.com/vandalo/MagicianApprentice/wiki/Monsters) _**SPOIL!!!**_
