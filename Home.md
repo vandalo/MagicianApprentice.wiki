@@ -36,6 +36,9 @@ You can move through the rooms of the game using direction commands. One directi
 You will have to face the monster you will go finding during your adventure. To fight them you have the support of your spells. 
 
 To use an spell you must have the item _SpellbookPage_ which correspond at the spell apart from the mana needed to cast it.
+
+To cast them just say the name of each spell.
+
 * Ignite: 
   * Cost: 20 mana.
   * Cooldown: 10 sec.
