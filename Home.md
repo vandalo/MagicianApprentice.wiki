@@ -1,5 +1,8 @@
 # MagicianApprentice
 Magician Apprentice is a game console which is remake of the classical game "Zork" with some new amaizing stuff like fights at **real time** and **spells**
+
+Here you can find the [web](https://vandalo.github.io/MagicianApprentice/).
+
 ## Story
 You are a magician apprentice. After many year of studies you have arrived at your final exam. This time the exam is different, it consists on a real work that magic council have assigned to you.
 
