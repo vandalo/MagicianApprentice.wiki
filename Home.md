@@ -49,3 +49,7 @@ To use an spell you must have the item _SpellbookPage_ which correspond at the s
   * Cost: 20 mana.
   * Cooldown: 20 sec.
   * Effect: The room enemy's cooldown will be doubled forever. 
+
+## Map
+
+You can find the map of the game [here](https://github.com/vandalo/MagicianApprentice/wiki/Map)
