@@ -60,3 +60,4 @@ So using the shield you should need 35 Hp to kill the dragon and you have 50!
 * Exura (With the dealy you use the spells and move between rooms  it's extremly possible you need an exura here)
 * Ignite (With this ignite you kill the dragon)
 
+_CARE! You'll need 100 mana points to cast all this spells!_
