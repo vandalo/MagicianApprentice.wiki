@@ -44,7 +44,7 @@ To use an spell you must have the item _SpellbookPage_ which correspond at the s
 To cast them just say the name of each spell.
 
 * Ignite: 
-  * Cost: 20 mana.
+  * Cost: 10 mana.
   * Cooldown: 10 sec.
   * Effect: This will cause 10hp damage at the monster on the room.
 * Exura: 
